@@ -1,0 +1,27 @@
+name: Share_Caring
+on:
+ workflow_dispatch:
+jobs:
+ download:
+  runs-on: ubuntu-latest
+  steps:
+   - name: writing
+     run: echo "sex and the city" > src/src.txt
+   - name: downloading
+     uses: actions/upload-artifact@v4
+     with:
+       name: file
+       path: src
+ upload:
+  runs-on: ubuntu-latest 
+  needs: download
+  steps:
+   - name: uploading file
+     uses: actions/download-artifact@v4
+     with:
+      name: file
+      path: src
+   - name: listing
+     run: ls -la /src
+   - name: display
+     run: cat src/src.txt
