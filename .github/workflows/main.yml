@@ -6,7 +6,9 @@ jobs:
   runs-on: ubuntu-latest
   steps:
    - name: writing
-     run: echo "sex and the city" > src/src.txt
+     run: |
+       mkdirp -p src
+       echo "sex and the city" > src/src.txt
    - name: downloading
      uses: actions/upload-artifact@v4
      with:
