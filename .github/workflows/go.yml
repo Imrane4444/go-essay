@@ -10,6 +10,6 @@ jobs:
  tell:
   runs-on: ubuntu-latest
   steps:
-   - uses: action/checkout@v7
+   - uses: actions/checkout@v7
    - run: echo "a go file has been modified"
    
