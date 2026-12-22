@@ -7,7 +7,7 @@ jobs:
   steps:
    - name: writing
      run: |
-       mkdirp -p src
+       mkdir -p src
        echo "sex and the city" > src/src.txt
    - name: downloading
      uses: actions/upload-artifact@v4
