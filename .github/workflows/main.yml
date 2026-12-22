@@ -24,6 +24,6 @@ jobs:
       name: file
       path: src
    - name: listing
-     run: ls -la /src
+     run: ls -la src
    - name: display
      run: cat src/src.txt
